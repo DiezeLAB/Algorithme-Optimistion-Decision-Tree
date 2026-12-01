@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Recherche du nombre optimal de feuilles avec DecisionTreeRegressor
 
 ## 1. Introduction
@@ -141,3 +142,7 @@ Cette expérimentation illustre un principe fondamental du Machine Learning :
 **Un modèle plus complexe n'est pas nécessairement un meilleur modèle. L'objectif est de trouver la complexité qui permet de mieux généraliser sur des données jamais observées.**
 
 ![Évolution de la MAE](evolution_de_la_MAE_en_fonction_de_max_leaf_node.png)
+=======
+# Algorithme-Optimistion-Decision-Tree
+Implementation and exploration of decision tree algorithms, focusing on optimization techniques and model performance.
+>>>>>>> 3265423bddae6bbc778bd6117745e15cd548decc
